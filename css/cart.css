@@ -1,0 +1,28 @@
+body {
+    height: 100dvh !important;
+}
+.back {
+  background: blue;
+  color: #fffff7;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin-top: 1rem;
+  margin-right: 75rem;
+  display: inline-block;
+}
+.img {
+    width: 300px;
+    margin: 0 auto;
+    display: block;
+}
+.title {
+    color: #FFF;
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+.paragraf {
+    color: #FFF;
+    text-align: center;
+    font-size: 2.5rem;
+}

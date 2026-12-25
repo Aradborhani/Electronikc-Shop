@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fa-IR" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت نام</title>
+    <link rel="icon" href="../assets/images/Glowing Blue Microchip Circuit Icon.png" />
+        <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/sing-in.css">
+    <link rel="stylesheet" href="../css/reset.css">
+</head>
+<body>
+    <a href="../index.html" class="back">
+        برگشت
+        <i class="ri-arrow-left-long-line"></i>
+    </a>
+    <form action="#" class="form">
+        <h1 class="title">ثبت نام</h1>
+        <label for="fullname">نام و نام خوانوادگی را وارد کنید</label>
+        <input type="text" name="fullname" id="fullname" placeholder="نام و نام خوانوادگی" class="input" required>
+
+        <label for="email">ایمیل خود را وارد کنید</label>
+        <input type="email" name="email" id="email" placeholder="ایمیل" class="input email" required>
+
+        <label for="password">پسورد خود را وارد کنید</label>
+        <input type="password" name="password" id="password" placeholder="پسورد" class="input" required>
+
+        <label for="tel">شماره تماس خود را وارد کنید</label>
+        <input type="tel" name="tel" id="tel" placeholder="شماره تماس" class="input" required>
+
+        <h3>جنسیت خود را انتخواب کنید</h3>
+        <!-- نام این جنسیت را بعدا بنویس -->
+        <label for="tgff" class="gender">مرد</label>
+        <input type="radio" name="gender" id="tgff" checked value="man">
+
+        <label for="tgfgh" class="gender">زن</label>
+        <input type="radio" name="gender" id="tgfgh" value="woman">
+
+        <button type="submit" class="btn">ثبت نام</button>
+    </form>
+</body>
+</html>

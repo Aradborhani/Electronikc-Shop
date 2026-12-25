@@ -1,0 +1,319 @@
+
+/* start styles header */
+#header .logo {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+#header .map {
+  color: #b30a0a;
+}
+#header {
+  backdrop-filter: blur(10px);
+  z-index: 10;
+  background: #363636c0;
+  width: 100dvw;
+  border-bottom: 2px solid #000;
+  padding: 20px;
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#header .box-img {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+#header .box-img .title-name {
+  color: #f60;
+  font-size: 150%;
+}
+#header .your-map {
+  background: orangered;
+  color: #531c08;
+  border-radius: 5px;
+  padding: 0.5rem 0.6rem;
+}
+#header .input-box {
+  background: #505050cc;
+  border: 2px solid #000;
+  border-radius: 10px;
+  padding: 0.2rem;
+}
+#header .input-box .input {
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: none;
+  padding: 0.2rem;
+  color: #ccc8c8;
+  width: 200px;
+}
+#header .input-box .input::placeholder {
+  color: #aaa;
+}
+#header .input-box .submit {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: #bbb;
+}
+#header .sing-in {
+  background: orangered;
+  color: #531c08;
+  padding: 0.5rem 0.6rem;
+  border-radius: 7px;
+}
+#header .cart {
+  font-size: 2rem;
+}
+/*==============================
+start style navbar
+==============================*/
+.navbar {
+  backdrop-filter: blur(10px);
+  z-index: 10;
+  position: fixed;
+  top: 92px;
+  display: flex;
+  background: #363636c0;
+  border-bottom: 3px solid #000;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  opacity: 0;
+  transition: all 0.5s;
+  &:hover {
+    opacity: 1;
+  }
+}
+.navbar .navbar-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100dvw;
+}
+.navbar .li-link {
+    overflow: hidden;
+}
+.navbar .li-link .navbar-link {
+    position: relative;
+    padding-bottom: 1px;
+}
+.navbar .li-link .navbar-link::after {
+  content: "";
+  width: 100%;
+  height: 3px;
+  background: #f60;
+  position: absolute;
+  bottom: 0;
+  left: -100%;
+  transition: all 0.3s;
+}
+.navbar .li-link .navbar-link:hover::after {
+  left: 0;
+}
+/* =========================================================
+start style main
+=========================================================*/
+.main {
+    padding-top: 150px;
+    display: flex;
+    width: 90dvw;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin: 0 auto;
+}
+.main .section .section-image {
+    width: 100px;
+    text-align: center;
+    margin-right: 40%;
+    transform: translateX(25%);
+}
+.main .section {
+    position: relative;
+    margin: 20px;
+    width: 240px;
+    background: #111;
+    border-radius: 20px;
+    padding: 20px;
+    display: inline-block;
+    &:hover .like-btn {
+      opacity: 1;
+      pointer-events: auto;
+    }
+}
+.main .section .section-title {
+    color: #f60;
+    border-top: 2px solid #555;
+    margin-top: 5px;
+    padding-top: 5px;
+    margin-bottom: 20px;
+}
+.main .section .box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.main .section .box .title {
+    color: #f60;
+    word-spacing: 5px;
+}
+.main .section .buy-btn {
+    border: none;
+    padding: 3px 10px;
+    background: rgba(99, 99, 99, 0.534);
+    color: #fff;
+    border-radius: 20px;
+    font-family: vazir;
+    font-size: 1.1rem;
+}
+.main .section .buy-btn::after {
+  content: "+";
+  font-size: 1.1rem;
+  padding-right: 15px;
+  cursor: pointer;
+}
+.main .section .buy-btn::before {
+  content: "—";
+  font-size: 1.1rem;
+  padding-left: 15px;
+  cursor: pointer;
+}
+.main .section .like-btn {
+  border: none;
+  color: #b92106;
+  background: #411403;
+  border-radius: 50%;
+  display: block;
+  width: 25px;
+  height: 25px;
+  font-size: 0.9rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+  opacity: 0;
+  pointer-events: none;
+  &:hover {
+    font-size: 1.2rem;
+    width: 35px;
+    height: 35px;
+    right: 11px;
+    top: 11px;
+    background: #881304;
+    color: #ff2600;
+  }
+}
+/* ========================================================================
+start style footer
+========================================================================*/
+.footer {
+  background: #363636;
+  border-top: 2px solid #000;
+}
+.footer .footer-box {
+  width: 80%;
+  margin: 0 auto;
+}
+.footer .footer-box .footer-title {
+  color: #f60;
+  font-size: 2rem;
+  font-weight: 900;
+}
+.footer .footer-box .box-chat {
+  margin-top: 20px;
+  background: orangered;
+  width: 300px;
+  border-radius: 20px;
+  border: 2px solid #000;
+  color: #fff;
+  padding: 5px 10px;
+}
+.footer .footer-box .box-chat .name-youser {
+  margin-top: 5px;
+  color: #d3d3d0;
+}
+.footer .footer-box .box-chat .like-star {
+  user-select: none;
+  font-size: 1.3rem;
+}
+.footer .footer-box .box-chats {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.footer .footer-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.footer .form-box {
+  margin-top: 30px;
+  padding-bottom: 20px;
+}
+.footer .footer-form .footer-form-submit {
+  background: none;
+  border: none;
+  color: rgb(0, 217, 255);
+  font-size: 2rem;
+  cursor: pointer;
+}
+.footer .footer-form .input {
+  border: none;
+  outline: none;
+  background: #ccc8c8;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-size: 1rem;
+}
+.footer .go-up {
+  color: #000;
+  background: #4d4c4c7a;
+  border: 1px solid black;
+  border-radius: 50%;
+  display: block;
+  padding: 2px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
+.footer .footer-box .box-btn {
+  display: flex;
+  align-items: center;
+  margin-right: 80px;
+}
+.footer .form-box .star {
+  font-size: 1.5rem;
+  cursor: pointer;
+  border: none;
+  background: none;
+  filter: grayscale(15);
+  user-select: none;
+}
+.footer .form-box .star.action {
+  filter: none;
+}
+::selection {
+  background: #0ff;
+  color: #f00;
+}
+.n {
+  color: #f60;
+  cursor: pointer;
+} 
+/* ==================================================================
+start style to photo
+==================================================================*/
+.img {
+  height: 90px;
+  object-fit: contain;
+}
